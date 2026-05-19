@@ -1,0 +1,17 @@
+# Secrets locaux
+backend/start.sh
+**/.env
+**/.env.local
+
+# Java
+backend/target/
+*.class
+*.jar
+
+# Node
+node_modules/
+web/dist/
+mobile/.expo/
+
+# OS
+.DS_Store
