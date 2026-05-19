@@ -4,7 +4,7 @@ backend/start.sh
 **/.env.local
 
 # Java
-backend/target/
+**/target/
 *.class
 *.jar
 
